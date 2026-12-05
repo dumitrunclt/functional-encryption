@@ -13,6 +13,7 @@ Functional Encryption (FE) generalizes public-key cryptography by allowing priva
     - [Lightweight & IoT-Focused Libraries](#lightweight--iot-focused-libraries)
     - [Hardware-Assisted & Specialized Implementations](#hardware-assisted--specialized-implementations)
     - [General Cryptographic & Math Libraries](#general-cryptographic--math-libraries)
+    - [Others](#others)
 - [Foundational Papers for Implementations](#foundational-papers-for-implementations)
 - [Related Awesome Lists](#related-awesome-lists)
 
