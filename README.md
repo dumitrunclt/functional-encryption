@@ -2,9 +2,9 @@
 
 A curated list of open-source libraries, software implementations, frameworks, and foundational papers for Multi-Party Functional Encryption (MPFE), including references to more specific notions such as Multi-Input Functional Encryption (MIFE) and Decentralized Multi-Client FE (DMCFE), but also (to some extent) well-known Identity-Based Encryption (IBE) and Attribute-Based Encryption (ABE).
 
-This repository is intended to support the paper [**Multi-Party Functional Encryption (MPFE): A tool in the distributed and decentralized world**](https://eprint.iacr.org/2025/1902.pdf) and maintain an up to date list of MPFE implementations.
-
 Functional Encryption (FE) generalizes public-key cryptography by allowing private key holders to evaluate specific functions over encrypted data without decrypting the full plaintext. Multi-Party Functional Encryption (MPFE) extend this to decentralized ciphertexts and keys, enabling computation over ciphertexts and keys originating from distributed sources.
+
+**Note:** This repository is intended to support the paper [**Multi-Party Functional Encryption (MPFE): A tool in the distributed and decentralized world**](https://eprint.iacr.org/2025/1902.pdf) and maintain an up to date list of MPFE implementations (ongoing)
 
 ## Contents
 - [Libraries](#libraries)
@@ -117,3 +117,5 @@ Curated repositories and community collections focusing on adjacent privacy-pres
 This list was developed as part of the [PATTERN](https://chistera-pattern.github.io/) research project.
 
 This work was supported by a grant of the Ministry of Research, Innovation and Digitalization, CNCS/CCCDI - UEFISCDI, project number ERANET-CHISTERA-IV-PATTERN, within PNCDI IV. [PATTERN (UB)](https://sites.google.com/unibuc.ro/patternub/) 
+
+
