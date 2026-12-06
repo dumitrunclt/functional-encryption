@@ -1,4 +1,4 @@
-#  Functional Encryption (FE) & Multi-Party Functional Encryption (MPFE)
+#  Multi-Party Functional Encryption (MPFE)
 
 A curated list of open-source libraries, software implementations, frameworks, and foundational papers for Multi-Party Functional Encryption (MPFE), including references to more specific notions such as Multi-Input Functional Encryption (MIFE) and Decentralized Multi-Client FE (DMCFE), but also (to some extent) well-known Identity-Based Encryption (IBE) and Attribute-Based Encryption (ABE).
 
