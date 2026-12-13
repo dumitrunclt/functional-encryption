@@ -39,7 +39,7 @@ Libraries specifically designed to implement core Functional Encryption (FE), Mu
 - [**PyFE**](https://github.com/OpenMined/PyFE) (`Python`) - OpenMined library implementing Functional Encryption schemes in Python.
 - [**FHIPE**](https://github.com/kevinlewi/fhipe) (`C` / `Python`) - Implementation of Function-Hiding Inner Product Encryption (FHIPE) by Kevin Lewi.
 - [**OpenFHE**](https://github.com/openfheorg/openfhe-development) (`C++`) – Open-source lattice cryptography framework that includes implementations for lattice-based Inner-Product Functional Encryption (IPFE) schemes.
-
+- [**LibPFE**](https://github.com/WeiqiNs/LibPFE)  (`C` / `C++`) / [**GoPFE**](https://github.com/WeiqiNs/GoPFE) (`Go`) / [**RustPFE**](https://github.com/WeiqiNs/RustPFE) (`Rust`) - Pairing-based functional encryption library implementing eight function-hiding inner-product and quadratic FE schemes. See also CudaPFE lower.
 
 ### Attribute-Based (ABE) & Identity-Based (IBE) Libraries
 
@@ -66,7 +66,7 @@ Frameworks leveraging specialized secure hardware accelerators or hardware encla
 - **Iron** (`C` / `C++`) - Functional Encryption using Intel SGX hardware enclaves to support arbitrary functions efficiently via isolated execution.
 - [**Enclaved-FE**](https://github.com/cryptohackathon/enclaved-FE) - Framework (C++) enabling applications using FENTEC Functional Encryption libraries (CiFEr, GoFE) to run inside Intel SGX secure enclaves.
 - [**CiFEr-GPU**](https://github.com/Artemisl/CiFEr-GPU) - GPU-accelerated functional encryption library (C/CUDA) extending CiFEr with CUDA Baby-Step Giant-Step (BSGS) discrete logarithm solving and MNIST benchmarks.
-- [**CudaPFE**](https://github.com/WeiqiNs/CudaPFE) - Pairing-based functional encryption in CUDA/C++ implementing batched function-hiding inner-product and quadratic FE schemes on NVIDIA GPUs.
+- [**CudaPFE**](https://github.com/WeiqiNs/CudaPFE) - Pairing-based functional encryption in CUDA/C++ implementing batched function-hiding inner-product and quadratic FE schemes on NVIDIA GPUs. See also LibPFE/GoPFE/RustPFE upper.
 
 
 ### General Cryptographic & Math Libraries
