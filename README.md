@@ -14,9 +14,9 @@ Functional Encryption (FE) generalizes public-key cryptography by allowing priva
     - [Hardware-Assisted & Specialized Implementations Libraries](#hardware-assisted--specialized-implementations-libraries)
     - [General Cryptographic & Math Libraries](#general-cryptographic--math-libraries)
     - [Others](#others)
-- [Foundational Papers for Implementations](#foundational-papers-for-implementations)
+- [Foundational Papers for Implementations & Paper Artifacts](#foundational-papers-for-implementations--paper-artifacts)
     - [Attribute-Based & Identity-Based](#attribute-based-abe--identity-based-ibe)
-    - [Applications of MPFE](#application-of-mpfe)
+    - [Applications of MPFE](#applications-of-mpfe)
     - [Hardware-Assisted & Specialized Implementations](#hardware-assisted--specialized-implementations)
 - [Related Awesome Lists](#related-awesome-lists)
 
