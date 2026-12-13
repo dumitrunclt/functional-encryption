@@ -85,7 +85,7 @@ Underlying mathematical and pairing libraries that do not implement FE natively 
 
   
 
-## Foundational Papers for Implementations - Paper Artifacts
+## Foundational Papers for Implementations & Paper Artifacts
 
 Academic research papers and technical specifications that explicitly introduce, underpin, or evaluate the specific software libraries and implementations listed in this repository.
 
