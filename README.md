@@ -11,10 +11,13 @@ Functional Encryption (FE) generalizes public-key cryptography by allowing priva
     - [Dedicated FE and MIFE Libraries](#dedicated-fe-and-mife-libraries)
     - [Attribute-Based & Identity-Based Libraries](#attribute-based-abe--identity-based-ibe-libraries)
     - [Lightweight & IoT-Focused Libraries](#lightweight--iot-focused-libraries)
-    - [Hardware-Assisted & Specialized Implementations](#hardware-assisted--specialized-implementations)
+    - [Hardware-Assisted & Specialized Implementations Libraries](#hardware-assisted--specialized-implementations-libraries)
     - [General Cryptographic & Math Libraries](#general-cryptographic--math-libraries)
     - [Others](#others)
 - [Foundational Papers for Implementations](#foundational-papers-for-implementations)
+    - [Attribute-Based & Identity-Based](#attribute-based-abe--identity-based-ibe)
+    - [Applications of MPFE](#application-of-mpfe)
+    - [Hardware-Assisted & Specialized Implementations](#hardware-assisted--specialized-implementations)
 - [Related Awesome Lists](#related-awesome-lists)
 
 
@@ -56,7 +59,7 @@ Software implementations specifically optimized to deploy Functional Encryption 
 - **sumFE / sumFE v2** (`C` / `Embedded`) - Lightweight Functional Encryption implementation optimized for IoT and resource-constrained microcontrollers.
   
 
-### Hardware-Assisted & Specialized Implementations
+### Hardware-Assisted & Specialized Implementations Libraries
 
 Frameworks leveraging specialized secure hardware accelerators or hardware enclaves to evaluate arbitrary functions over encrypted data.
 
@@ -76,8 +79,13 @@ Underlying mathematical and pairing libraries that do not implement FE natively 
 - [**mcl**](https://github.com/herumi/mcl) (`C` / `C++`) – High-performance pairing library for BLS12-381 and BN254 curves, frequently used as a fast backend for pairing-based functional keys.
 - [**RELIC**](https://github.com/relic-toolkit/relic) (`C` / `C++`) – A flexible, high-performance cryptographic toolkit supporting pairing-friendly curves, elliptic curve cryptography, and finite field arithmetic across server and embedded architectures.
 
+### Others
+- [**IPFE Browser Extension**](https://github.com/systemslibrarian/crypto-lab-function-key) - Function Key. IPFE in [browser](https://systemslibrarian.github.io/crypto-lab-function-key/)
 
-## Foundational Papers for Implementations / Paper Artifacts
+
+  
+
+## Foundational Papers for Implementations - Paper Artifacts
 
 Academic research papers and technical specifications that explicitly introduce, underpin, or evaluate the specific software libraries and implementations listed in this repository.
 
@@ -97,24 +105,21 @@ Academic research papers and technical specifications that explicitly introduce,
   - Abdalla et al., *"Simple Functional Encryption Schemes for Inner Products"*, CRYPTO 2015\. [ePrint 2015/017](https://eprint.iacr.org/2015/017) — *Foundational paper for IPFE implemented across GoFE, CiFEr, and DMCFE.*
 
 
- ### Attribute-Based (ABE) & Identity-Based (IBE) Paper Artifacts
+ ### Attribute-Based (ABE) & Identity-Based (IBE)
  
 -  [**CP-ABE**](https://github.com/RajWorking/CP-ABE) (`Python`) - Paper artifact. Bagchi, P., Bera, B., Maheshwari, R., Das, A. K., Yau, D. K., & Sikdar, B. (2023, May). An efficient and secure post-quantum multi-authority ciphertext-policy attribute-based encryption method using lattice. In IEEE INFOCOM 2023-IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS) (pp. 1-6). IEEE. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10225757)
 -  [**HIBP-IPFE**](https://github.com/chengyi-chris/HIBP-IPFE) (`Python`) - Paper artifact. Lee, C. Y., Liu, Z. Y., Mambo, M., & Tso, R. (2024). Privacy‐Enhanced Data Sharing Systems from Hierarchical ID‐Based Puncturable Functional Encryption with Inner Product Predicates. IET Information Security, 2024(1), 5535196 [Paper](https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/2024/5535196)
 -  **MA-ABE for Mobile Cloud Computing (MCC)** Koe et al., *"Decentralized and Lightweight Server-Aided Revocable Attribute-Based Encryption for Mobile Cloud Computing"*, IEEE Transactions on Dependable and Secure Computing, 2026. [IEEE TDSC](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11535106) - Paper artifact: [Decentralized-Revocable-ABE-MCC](https://github.com/arthursandorvk/Decentralized-Revocable-ABE-MCC)
 
 
-### Applications of MPFE - Paper Artifacts
+### Applications of MPFE
 
 - [**EncCluster**](https://github.com/SamaneMohammadi/EncCluster)(`Python`) - EncCluster uses DMCFE for Federated Learning (FL). Artifact for Tsouvalas, V., Mohammadi, S., Balador, A., Ozcelebi, T., Flammini, F., & Meratnia, N. (2025). EncCluster: Scalable functional encryption in federated learning through weight clustering and probabilistic filters. Pervasive and Mobile Computing, 108, 102021. [Paper](https://www.sciencedirect.com/science/article/pii/S1574119225000100)
 - [**FLAD-MIFE**](https://github.com/aleph-fbk/flad-mife) (`Python`) - FLAD (Federated Learning approach to DDoS Attack Detection) is an adaptive Federated Learning (FL) using MIFE, proposed in the research paper: Sorbera, E., Zanetti, F., Brandi, G., Tomasi, A., Doriguzzi-Corin, R., & Ranise, S. (2025, November). Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options. In 2025 3rd International Conference on Foundation and Large Language Models (FLLM) (pp. 1188-1195). IEEE. [Paper](https://ieeexplore.ieee.org/document/11391241/)
 
 
-### Hardware-Assisted & Specialized Implementations - Paper Artifacts
+### Hardware-Assisted & Specialized Implementations
 - [**FENTEC** Acceleration of FE-QF with Xilinx Zynq MPSoC]() - Hardware accelerator for Functional Encryption for Quadratic Functions (FE-QF) scheme introduced in the research paper: Bahadori, M., Järvinen, K., Marc, T., & Stopar, M. (2021). Speed reading in the dark: Accelerating functional encryption for quadratic functions with reprogrammable hardware. IACR Transactions on Cryptographic Hardware and Embedded Systems, 1-27. [Paper](https://tches.iacr.org/index.php/TCHES/article/view/8966/8544) 
-
-### Others
-- [**IPFE Browser Extension**](https://github.com/systemslibrarian/crypto-lab-function-key) - Function Key. IPFE in [browser](https://systemslibrarian.github.io/crypto-lab-function-key/)
 
 
 ## Related Awesome Lists
