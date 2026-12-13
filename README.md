@@ -13,11 +13,12 @@ Functional Encryption (FE) generalizes public-key cryptography by allowing priva
     - [Lightweight & IoT-Focused Libraries](#lightweight--iot-focused-libraries)
     - [Hardware-Assisted & Specialized Implementations Libraries](#hardware-assisted--specialized-implementations-libraries)
     - [General Cryptographic & Math Libraries](#general-cryptographic--math-libraries)
-    - [Others](#others)
+    - [Other Libraries](#other-libraries)
 - [Foundational Papers for Implementations & Paper Artifacts](#foundational-papers-for-implementations--paper-artifacts)
     - [Attribute-Based & Identity-Based](#attribute-based-abe--identity-based-ibe)
     - [Applications of MPFE](#applications-of-mpfe)
     - [Hardware-Assisted & Specialized Implementations](#hardware-assisted--specialized-implementations)
+    - [Others](#others)
 - [Related Awesome Lists](#related-awesome-lists)
 
 
@@ -82,9 +83,8 @@ Underlying mathematical and pairing libraries that do not implement FE natively 
 - [**mcl**](https://github.com/herumi/mcl) (`C` / `C++`) – High-performance pairing library for BLS12-381 and BN254 curves, frequently used as a fast backend for pairing-based functional keys.
 - [**RELIC**](https://github.com/relic-toolkit/relic) (`C` / `C++`) – A flexible, high-performance cryptographic toolkit supporting pairing-friendly curves, elliptic curve cryptography, and finite field arithmetic across server and embedded architectures.
 
-### Others
+### Other Libraries
 - [**IPFE Browser Extension**](https://github.com/systemslibrarian/crypto-lab-function-key) - Function Key. IPFE in [browser](https://systemslibrarian.github.io/crypto-lab-function-key/)
-
 
   
 
@@ -125,6 +125,9 @@ Machine Learning:
 - **Intel SGX Hardware-Assisted FE (Iron)** Fisch et al., *"Iron: Functional Encryption using Intel SGX"*, ACM CCS 2017\. [Paper](https://dl.acm.org/doi/10.1145/3133956.3134106) — *Underlies the Iron enclave framework.*
 - **Hardware accelerator** Bahadori et al., *"Speed reading in the dark: Accelerating functional encryption for quadratic functions with reprogrammable hardware"*, CHES 2021\. — *Hardware accelerator for Functional Encryption for Quadratic Functions (FE-QF) scheme.*
 - [**cuFE**](https://github.com/hkh112/cuFE) (`Terra`, `Cuda`, `C`, `C++`) - High-performance GPU implementation (CUDA/C/C++) of Ring-LWE Inner-Product Functional Encryption (IPFE) with applications to privacy-preserving Support Vector Machines (SVM). Han, K. H., Lee, W. K., Karmakar, A., Mera, J. M. B., & Hwang, S. O. (2023). cuFE: High performance privacy preserving support vector machine with inner-product functional encryption. IEEE Transactions on Emerging Topics in Computing, 12(1), 328-343. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10089390)
+
+### Others
+- [**SPADE**](https://github.com/hosseinabdinf/SPADE) (`Go`) - Enables selective and partial decryption queries over encrypted vectors. Nuoskala, C., Abdinasibfar, H., & Michalas, A. (2024, October). Spade: Digging into selective and partial decryption using functional encryption. In International Conference on Security and Privacy in Communication Systems (pp. 34-58). Cham: Springer Nature Switzerland. [ePrint 1387/2024](https://eprint.iacr.org/2024/1387)).
   
 ## Related Awesome Lists
 
