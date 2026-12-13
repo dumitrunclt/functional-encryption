@@ -89,14 +89,16 @@ Underlying mathematical and pairing libraries that do not implement FE natively 
 
 Academic research papers and technical specifications that explicitly introduce, underpin, or evaluate the specific software libraries and implementations listed in this repository.
 
-- **Lightweight FE for IoT (sumFE)**
-  - Frimpong et al., *"Need for Speed: Leveraging the Power of Functional Encryption for Resource-Constrained Devices"*, IoTBD 2024\. — *Underlies the sumFE library.*
-- **GoFE &amp; FENTEC Framework**
-  - FENTEC Consortium, *"Functional ENcryption TEChnologies (FENTEC)"*, EU H2020 Project. [fentec.eu](https://fentec.eu/) — *Underlies GoFE and CiFEr.*
+- **Multi-party Functional Encryption (MPFE)** Agrawal, S., Goyal, R., & Tomida, J. (2021, November). Multi-party functional encryption. In Theory of Cryptography Conference (pp. 224-255). Cham: Springer International Publishing. [ePrint 2020/1266](https://eprint.iacr.org/2020/1266.pdf)
 - **Decentralized Multi-Client Functional Encryption (DMCFE)** 
   - Chotard et al., *"Decentralized Multi-Client Functional Encryption for Inner Product"*, ASIACRYPT 2018\. [ePrint 2018/699](https://eprint.iacr.org/2018/699) — *Underlies the Cosmian DMCFE implementation.*
 - **Inner-Product Functional Encryption Foundations**
   - Abdalla et al., *"Simple Functional Encryption Schemes for Inner Products"*, CRYPTO 2015\. [ePrint 2015/017](https://eprint.iacr.org/2015/017) — *Foundational paper for IPFE implemented across GoFE, CiFEr, and DMCFE.*
+- **Lightweight FE for IoT (sumFE)**
+  - Frimpong et al., *"Need for Speed: Leveraging the Power of Functional Encryption for Resource-Constrained Devices"*, IoTBD 2024\. — *Underlies the sumFE library.*
+- **GoFE &amp; FENTEC Framework**
+  - FENTEC Consortium, *"Functional ENcryption TEChnologies (FENTEC)"*, EU H2020 Project. [fentec.eu](https://fentec.eu/) — *Underlies GoFE and CiFEr.*
+
 
 
  ### Attribute-Based (ABE) & Identity-Based (IBE)
@@ -108,10 +110,12 @@ Academic research papers and technical specifications that explicitly introduce,
 
 ### Applications of MPFE
 
+Machine Learning:
+
 - **FE Libraries for Machine Learning &amp; Survey** Panzade et al., *"Privacy-Preserving Machine Learning Using Functional Encryption: Opportunities and Challenges"*, IEEE Internet of Things Journal, 2023\. — *Analyzes performance and utility of FLINT, PBC, GoFE, and PyFE for PPML.*
 - [**EncCluster**](https://github.com/SamaneMohammadi/EncCluster)(`Python`) - EncCluster uses DMCFE for Federated Learning (FL). Artifact for Tsouvalas, V., Mohammadi, S., Balador, A., Ozcelebi, T., Flammini, F., & Meratnia, N. (2025). EncCluster: Scalable functional encryption in federated learning through weight clustering and probabilistic filters. Pervasive and Mobile Computing, 108, 102021. [Paper](https://www.sciencedirect.com/science/article/pii/S1574119225000100)
 - [**FLAD-MIFE**](https://github.com/aleph-fbk/flad-mife) (`Python`) - FLAD (Federated Learning approach to DDoS Attack Detection) is an adaptive Federated Learning (FL) using MIFE, proposed in the research paper: Sorbera, E., Zanetti, F., Brandi, G., Tomasi, A., Doriguzzi-Corin, R., & Ranise, S. (2025, November). Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options. In 2025 3rd International Conference on Foundation and Large Language Models (FLLM) (pp. 1188-1195). IEEE. [Paper](https://ieeexplore.ieee.org/document/11391241/)
-  
+
 
 ### Hardware-Assisted & Specialized Implementations
 - [**FENTEC** Acceleration of FE-QF with Xilinx Zynq MPSoC]() - Hardware accelerator for Functional Encryption for Quadratic Functions (FE-QF) scheme introduced in the research paper: Bahadori, M., Järvinen, K., Marc, T., & Stopar, M. (2021). Speed reading in the dark: Accelerating functional encryption for quadratic functions with reprogrammable hardware. IACR Transactions on Cryptographic Hardware and Embedded Systems, 1-27. [Paper](https://tches.iacr.org/index.php/TCHES/article/view/8966/8544) 
