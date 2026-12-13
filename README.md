@@ -86,6 +86,8 @@ Underlying mathematical and pairing libraries that do not implement FE natively 
 ### Other Libraries
 - [**IPFE Browser Extension**](https://github.com/systemslibrarian/crypto-lab-function-key) - Function Key. IPFE in [browser](https://systemslibrarian.github.io/crypto-lab-function-key/)
 
+Other implementations:
+- [**DistribitedIBE**](https://github.com/Fairblock/DistributedIBE) (`Go`) - Threshold IBE implementation.
   
 
 ## Foundational Papers for Implementations & Paper Artifacts
