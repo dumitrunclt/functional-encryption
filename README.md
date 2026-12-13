@@ -64,7 +64,10 @@ Software implementations specifically optimized to deploy Functional Encryption 
 Frameworks leveraging specialized secure hardware accelerators or hardware enclaves to evaluate arbitrary functions over encrypted data.
 
 - **Iron** (`C` / `C++`) - Functional Encryption using Intel SGX hardware enclaves to support arbitrary functions efficiently via isolated execution.
-  
+- [**Enclaved-FE**](https://github.com/cryptohackathon/enclaved-FE) - Framework (C++) enabling applications using FENTEC Functional Encryption libraries (CiFEr, GoFE) to run inside Intel SGX secure enclaves.
+- [**CiFEr-GPU**](https://github.com/Artemisl/CiFEr-GPU) - GPU-accelerated functional encryption library (C/CUDA) extending CiFEr with CUDA Baby-Step Giant-Step (BSGS) discrete logarithm solving and MNIST benchmarks.
+- [**CudaPFE**](https://github.com/WeiqiNs/CudaPFE) - Pairing-based functional encryption in CUDA/C++ implementing batched function-hiding inner-product and quadratic FE schemes on NVIDIA GPUs.
+
 
 ### General Cryptographic & Math Libraries
 
@@ -119,9 +122,9 @@ Machine Learning:
 
 ### Hardware-Assisted & Specialized Implementations
 - [**FENTEC** Acceleration of FE-QF with Xilinx Zynq MPSoC]() - Hardware accelerator for Functional Encryption for Quadratic Functions (FE-QF) scheme introduced in the research paper: Bahadori, M., Järvinen, K., Marc, T., & Stopar, M. (2021). Speed reading in the dark: Accelerating functional encryption for quadratic functions with reprogrammable hardware. IACR Transactions on Cryptographic Hardware and Embedded Systems, 1-27. [Paper](https://tches.iacr.org/index.php/TCHES/article/view/8966/8544) 
-- **Intel SGX Hardware-Assisted FE (Iron)** Fisch et al., *"Iron: Functional Encryption using Intel SGX"*, ACM CCS 2017\. [ACM DL](https://dl.acm.org/doi/10.1145/3133956.3134106) — *Underlies the Iron enclave framework.*
+- **Intel SGX Hardware-Assisted FE (Iron)** Fisch et al., *"Iron: Functional Encryption using Intel SGX"*, ACM CCS 2017\. [Paper](https://dl.acm.org/doi/10.1145/3133956.3134106) — *Underlies the Iron enclave framework.*
 - **Hardware accelerator** Bahadori et al., *"Speed reading in the dark: Accelerating functional encryption for quadratic functions with reprogrammable hardware"*, CHES 2021\. — *Hardware accelerator for Functional Encryption for Quadratic Functions (FE-QF) scheme.*
-
+- [**cuFE**](https://github.com/hkh112/cuFE) (`Terra`, `Cuda`, `C`, `C++`) - High-performance GPU implementation (CUDA/C/C++) of Ring-LWE Inner-Product Functional Encryption (IPFE) with applications to privacy-preserving Support Vector Machines (SVM). Han, K. H., Lee, W. K., Karmakar, A., Mera, J. M. B., & Hwang, S. O. (2023). cuFE: High performance privacy preserving support vector machine with inner-product functional encryption. IEEE Transactions on Emerging Topics in Computing, 12(1), 328-343. [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10089390)
   
 ## Related Awesome Lists
 
